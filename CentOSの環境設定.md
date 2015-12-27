@@ -1,18 +1,3 @@
-## 音楽再生
-1. ブラウザからXHRを投げる
-1. リクエストを受け取り、RailsからKernel#`を使ってyoutube-dlを走らせYoutubeから動画をダウンロード
-2. 音声ファイルを切り出す
-3. 音声ファイルをレスポンス
-4. ブラウザが受けとる
-5. WebAudioAPIでゴニョゴニョする
-6. 再生！
-
-開発手順
-1. まずはyoutube-dlで動画を取ってきて、音声ファイルを抜き出せるようにしましょう
-2. RailsのXHRの受け口のルーティングをしましょう
-3. アクションとか作りこみましょう
-
-## CentOSの環境設定
 * `youtube-dl`を`/user/local/bin`に配置
 * [動画変換ソフトFFmpegをCentOS6.6にインストール](http://takeshiyako.blogspot.jp/2015/03/ffmpeg-centos6.html)を参考にffmpegをインストール
 
